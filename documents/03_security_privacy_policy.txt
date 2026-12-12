@@ -1,0 +1,5 @@
+All uploaded customer documents are encrypted in transit using TLS 1.3 and encrypted at rest using AES-256 encryption keys rotated every 90 days.
+
+Temporary processing logs are retained for 30 days for debugging and automatically purged afterward. Personally identifiable information (PII) such as phone numbers and tax IDs must be masked before exporting logs to analytics dashboards.
+
+Incident response teams must notify affected administrators within 24 hours of confirming any unauthorized data access event.

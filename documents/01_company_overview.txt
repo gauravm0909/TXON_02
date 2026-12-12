@@ -1,0 +1,5 @@
+NovaPulse AI Labs was founded in 2022 in Bengaluru to build developer-friendly document intelligence and workflow automation tools for small and mid-sized enterprises.
+
+Our flagship platform, PulseDocs, processes invoices, support tickets, and internal policy manuals using lightweight retrieval pipelines and structured prompt engineering.
+
+Customer support operates Monday through Friday from 9:00 AM to 6:30 PM IST, with critical outage escalation available 24/7 via support@novapulse.example.

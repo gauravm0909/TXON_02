@@ -1,0 +1,5 @@
+TXON Level-01 AI Engineer interns complete four weekly projects sequentially across the 4-week internship program.
+
+Each completed task must be uploaded to its own GitHub repository following the naming convention TXON_task-no, such as TXON_01, TXON_02, TXON_03, and TXON_04, along with Python code, sample text files, and a setup README.md.
+
+After finishing each weekly task, interns record a short demonstration video walkthrough explaining the project, prompt structure, and code flow, then publish it on LinkedIn tagging TXON.

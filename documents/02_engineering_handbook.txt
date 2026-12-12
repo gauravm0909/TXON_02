@@ -1,0 +1,5 @@
+All backend microservices at NovaPulse AI Labs are standardized on Python 3.11 or newer, with type annotations and unit tests required before merging pull requests.
+
+Production API gateways enforce a default rate limit of 120 requests per minute per API key. Enterprise tiers can request a limit increase up to 1,200 requests per minute.
+
+Every pull request must receive at least two peer approvals and pass automated linting and test suites before deployment to staging. Production deployments run twice weekly on Tuesdays and Thursdays at 10:00 AM IST.
